@@ -1,0 +1,381 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #222;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+header {
+    height: 80px;
+    padding: 0 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: white;
+    border-bottom: 1px solid #eee;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.logo span,
+.titulo small,
+.hero span,
+.oferta small,
+.newsletter small {
+    color: #b08d57;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #b08d57;
+}
+
+.icons {
+    display: flex;
+    gap: 18px;
+}
+
+.hero {
+    min-height: 650px;
+    padding: 80px 8%;
+    display: flex;
+    align-items: center;
+    color: white;
+    background:
+        linear-gradient(90deg, rgba(0,0,0,.7), rgba(0,0,0,.2)),
+        url("https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1800&q=85")
+        center/cover;
+}
+
+.hero div {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 70px;
+    line-height: 1;
+    margin: 20px 0;
+}
+
+.hero p {
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #111;
+    color: white;
+    padding: 14px 25px;
+    margin-right: 8px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #b08d57;
+}
+
+.claro {
+    background: white;
+    color: #111;
+}
+
+.beneficios {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 35px 6%;
+    border-bottom: 1px solid #eee;
+}
+
+.beneficios div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    padding: 10px 25px;
+    border-right: 1px solid #eee;
+}
+
+.beneficios i {
+    color: #b08d57;
+    font-size: 25px;
+}
+
+.beneficios small {
+    color: #777;
+}
+
+.section {
+    padding: 80px 6%;
+}
+
+.titulo {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.titulo h2 {
+    font-size: 38px;
+    margin-top: 8px;
+}
+
+.categorias,
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.cat {
+    height: 420px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    color: white;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.cat:before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent, rgba(0,0,0,.7));
+}
+
+.cat h3,
+.cat span {
+    position: relative;
+    z-index: 1;
+}
+
+.cat h3 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.mujer {
+    background-image: url("https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format&fit=crop&w=900&q=80");
+}
+
+.hombre {
+    background-image: url("https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?auto=format&fit=crop&w=900&q=80");
+}
+
+.accesorios {
+    background-image: url("https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80");
+}
+
+.productos {
+    background: #f8f7f5;
+}
+
+.grid article {
+    background: white;
+    padding-bottom: 20px;
+}
+
+.grid article img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.grid article h3,
+.grid article p,
+.grid article b,
+.grid article small,
+.grid article a {
+    display: block;
+    margin: 10px 20px;
+}
+
+.grid article small {
+    color: #999;
+}
+
+.grid article p {
+    color: #c39438;
+}
+
+.oferta {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 450px;
+}
+
+.oferta > div {
+    background: url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1000&q=80") center/cover;
+}
+
+.oferta article {
+    padding: 70px 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: #eee;
+}
+
+.oferta h2 {
+    font-size: 50px;
+    margin: 15px 0;
+}
+
+.oferta p {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.noticias article {
+    border: 1px solid #eee;
+}
+
+.noticias article img {
+    height: 230px;
+}
+
+.noticias article a {
+    font-weight: bold;
+}
+
+.newsletter {
+    padding: 60px 8%;
+    background: #111;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.newsletter h2 {
+    margin-top: 10px;
+}
+
+form {
+    display: flex;
+    width: 450px;
+}
+
+input {
+    flex: 1;
+    padding: 15px;
+    border: 0;
+}
+
+button {
+    padding: 0 25px;
+    border: 0;
+    background: #b08d57;
+    color: white;
+    font-weight: bold;
+}
+
+footer {
+    padding: 60px 6% 30px;
+    background: #181818;
+    color: white;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+    gap: 50px;
+}
+
+footer a {
+    display: block;
+    color: #999;
+    margin: 12px 0;
+}
+
+footer p {
+    color: #999;
+    margin-top: 15px;
+}
+
+@media (max-width: 900px) {
+    nav {
+        gap: 12px;
+    }
+
+    .beneficios,
+    .categorias,
+    .grid,
+    footer {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .newsletter {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        height: auto;
+        padding: 20px;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        min-height: 600px;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .beneficios,
+    .categorias,
+    .grid,
+    .oferta,
+    footer {
+        grid-template-columns: 1fr;
+    }
+
+    .oferta > div {
+        min-height: 350px;
+    }
+
+    form {
+        width: 100%;
+    }
+}
